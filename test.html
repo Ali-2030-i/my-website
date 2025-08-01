@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="modal-overlay" id="join-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-btn">&times;</span>
+            <h2>Test Modal</h2>
+        </div>
+    </div>
+
+    <button class="cta-button join-us-btn">Open Modal</button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const joinModal = document.getElementById('join-modal');
+            const openModalBtns = document.querySelectorAll('.join-us-btn');
+            const closeModalBtn = document.getElementById('close-btn');
+
+            const openModal = () => joinModal.classList.add('active');
+            const closeModal = () => joinModal.classList.remove('active');
+
+            openModalBtns.forEach(btn => btn.addEventListener('click', openModal));
+            closeModalBtn.addEventListener('click', closeModal);
+        });
+    </script>
+</body>
+</html>

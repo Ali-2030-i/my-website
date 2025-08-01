@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حزب مستقبل وطن - رؤية جديدة لمصر</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <div id="preloader">
+        <img src="images/logo.png" alt="شعار حزب مستقبل وطن" class="preloader-logo">
+    </div>
+
+    <div class="modal-overlay" id="join-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-btn">&times;</span>
+            <div class="modal-header">
+                <img src="images/logo.png" alt="شعار الحزب" class="modal-logo">
+                <h2>انضم إلى مسيرة المستقبل</h2>
+                <p>املأ البيانات التالية لتصبح جزءاً من كيان الوطن.</p>
+            </div>
+            <form id="join-form">
+                <div class="input-group"><label for="fullName">الاسم بالكامل</label><input type="text" id="fullName" name="fullName" required></div>
+                <div class="input-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone" required></div>
+                <div class="input-group"><label for="nationalId">الرقم القومي (14 رقم)</label><input type="text" id="nationalId" name="nationalId" required pattern="\d{14}"></div>
+                <div class="input-group">
+                    <label for="governorate">المحافظة</label>
+                    <select id="governorate" name="governorate" required>
+                        <option value="" disabled selected>اختر محافظتك...</option>
+                        <option value="القاهرة">القاهرة</option>
+                        <option value="الجيزة">الجيزة</option>
+                        <option value="الأسكندرية">الأسكندرية</option>
+                        <option value="الدقهلية">الدقهلية</option>
+                        <option value="الشرقية">الشرقية</option>
+                        <option value="المنوفية">المنوفية</option>
+                        <option value="القليوبية">القليوبية</option>
+                        <option value="البحيرة">البحيرة</option>
+                        <option value="الغربية">الغربية</option>
+                        <option value="بور سعيد">بور سعيد</option>
+                        <option value="دمياط">دمياط</option>
+                        <option value="الإسماعيلية">الإسماعيلية</option>
+                        <option value="السويس">السويس</option>
+                        <option value="كفر الشيخ">كفر الشيخ</option>
+                        <option value="الفيوم">الفيوم</option>
+                        <option value="بني سويف">بني سويف</option>
+                        <option value="المنيا">المنيا</option>
+                        <option value="أسيوط">أسيوط</option>
+                        <option value="سوهاج">سوهاج</option>
+                        <option value="قنا">قنا</option>
+                        <option value="الأقصر">الأقصر</option>
+                        <option value="أسوان">أسوان</option>
+                        <option value="البحر الأحمر">البحر الأحمر</option>
+                        <option value="الوادي الجديد">الوادي الجديد</option>
+                        <option value="مطروح">مطروح</option>
+                        <option value="شمال سيناء">شمال سيناء</option>
+                        <option value="جنوب سيناء">جنوب سيناء</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-submit-btn">إرسال طلب الانضمام</button>
+            </form>
+        </div>
+    </div>
+
+    <header class="main-header" id="main-header">
+        <div class="container">
+            <a href="#" class="header-logo">
+                <img src="images/logo.png" alt="شعار حزب مستقبل وطن">
+                <span>مستقبل وطن</span>
+            </a>
+            <nav class="main-nav">
+                <a href="#about" class="nav-link">من نحن</a>
+                <a href="#news" class="nav-link">أخبار وفعاليات</a>
+                <a href="#contact" class="nav-link">تواصل معنا</a>
+                <button class="cta-button join-us-btn">انضم إلينا الآن</button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-content">
+            <h1>مستقبل وطن</h1>
+            <p>نعمل من أجل دولة قوية، حديثة، ومستقرة</p>
+            <button class="cta-button hero-cta join-us-btn">اكتشف المزيد وانضم إلينا</button>
+        </div>
+    </section>
+
+    <section id="about" class="page-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>ركائزنا الأساسية</h2>
+                <p>ثوابت ننطلق منها لبناء مستقبل أفضل لمصر</p>
+            </div>
+            <div class="principles-grid">
+                <div class="principle-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="principle-icon">🏛️</div>
+                    <h3>دولة قوية</h3>
+                    <p>دعم مؤسسات الدولة المصرية والحفاظ على استقرارها وسيادتها.</p>
+                </div>
+                <div class="principle-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="principle-icon">📈</div>
+                    <h3>تنمية مستدامة</h3>
+                    <p>تبني رؤية اقتصادية شاملة تهدف إلى تحقيق طفرة في كافة القطاعات.</p>
+                </div>
+                <div class="principle-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="principle-icon">👥</div>
+                    <h3>تمكين المواطن</h3>
+                    <p>الاستثمار في الشباب والمرأة وتوفير حياة كريمة لكل مصري.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="page-section dark-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>أحدث الأخبار والفعاليات</h2>
+                <p>نبقيك على إطلاع دائم بأنشطة الحزب على الساحة الوطنية.</p>
+            </div>
+            <div class="news-grid">
+                 <div class="news-card" data-aos="fade-right">
+                    <div class="news-image" style="background-image: url('images/WhatsApp Image 2025-08-01 at 6.11.26 AM.jpeg');"></div>
+                    <div class="news-content">
+                        <h4>اجتماع الهيئة البرلمانية لمناقشة خطط التنمية</h4>
+                        <span class="news-date">31 يوليو 2025</span>
+                        <p>عقد حزب مستقبل وطن اجتماعاً لمناقشة آخر مستجدات خطط التنمية...</p>
+                        <a href="#">اقرأ المزيد &larr;</a>
+                    </div>
+                </div>
+                 <div class="news-card" data-aos="fade-left">
+                    <div class="news-image" style="background-image: url('images/WhatsApp Image 2025-08-01 at 6.13.05 AM.jpeg');"></div>
+                    <div class="news-content">
+                        <h4>قافلة طبية شاملة في قرى محافظة الغربية</h4>
+                        <span class="news-date">30 يوليو 2025</span>
+                        <p>في إطار الدور المجتمعي، أطلق الحزب قافلة طبية لتقديم الرعاية الصحية...</p>
+                        <a href="#">اقرأ المزيد &larr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leadership" class="page-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>قيادات الحزب</h2>
+                <p>شخصيات وطنية تقود مسيرة العمل والعطاء</p>
+            </div>
+            <div class="leadership-grid">
+                <div class="leader-card" data-aos="fade-up">
+                    <div class="leader-photo">
+                        <img src="images/WhatsApp Image 2025-08-01 at 6.04.30 AM.jpeg" alt="صورة المستشار عبد الوهاب عبد الرازق">
+                    </div>
+                    <div class="leader-info">
+                        <h3>المستشار عبد الوهاب عبد الرازق</h3>
+                        <span>رئيس الحزب</span>
+                        <p class="leader-bio">يشغل منصب رئيس حزب مستقبل وطن، كما يُعرف كرئيس سابق للمحكمة الدستورية العليا ورئيس مجلس الشيوخ المصري. يُعد من أبرز وجوه القضاء المصري وله حضور بارز على الساحة التشريعية والسياسية.</p>
+                    </div>
+                </div>
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="leader-photo">
+                        <img src="images/WhatsApp Image 2025-08-01 at 6.04.41 AM.jpeg" alt="صورة النائب أحمد عبد الجواد">
+                    </div>
+                    <div class="leader-info">
+                        <h3>النائب أحمد عبد الجواد</h3>
+                        <span>الأمين العام</span>
+                        <p class="leader-bio">تم انتخابه بالإجماع كـ الأمين العام للحزب منذ سبتمبر 2024. يشغل أيضًا عضوية مجلس الشيوخ ضمن حزب مستقبل وطن.</p>
+                    </div>
+                </div>
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="leader-photo">
+                        <img src="images/WhatsApp Image 2025-08-01 at 6.04.49 AM.jpeg" alt="صورة الدكتور عبد الهادي أحمد القصبي">
+                    </div>
+                    <div class="leader-info">
+                        <h3>الدكتور عبد الهادي القصبي</h3>
+                        <span>رئيس الهيئة البرلمانية</span>
+                        <p class="leader-bio">يُمثّل حزب مستقبل وطن كـ رئيس الهيئة البرلمانية في مجلس النواب. يشغل أيضًا منصب رئيس لجنة التضامن الاجتماعي وممثل الأغلبية البرلمانية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>حزب مستقبل وطن</h3>
+                    <p>حزب سياسي يعمل وفقاً للدستور والقانون بهدف خدمة المواطن المصري وتحقيق التنمية الشاملة.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#news">الأخبار</a></li>
+                        <li><a href="#" class="join-us-btn">انضم إلينا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <p>المقر الرئيسي: التجمع الخامس، القاهرة</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/15zEMeUsEv/" title="Facebook" target="_blank">f</a>
+                        <a href="mailto:contact@mostqbalwatan.com" title="Email">e</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 - حزب مستقبل وطن. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000, // مدة الحركة بالمللي ثانية
+        once: true, // الحركة تحدث مرة واحدة فقط
+      });
+    </script>
+    <script src="script.js"></script>
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline"></div>
+</body>
+</html>
